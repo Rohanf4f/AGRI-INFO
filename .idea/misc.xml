@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DesignSurface">
+    <option name="filePathToZoomLevelMap">
+      <map>
+        <entry key="..\:/AGRIINFO/app/src/main/res/drawable-v24/roundbtn.xml" value="0.2005" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/drawable/ic_baseline_account_box_24.xml" value="0.158" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/about_us.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_about_us.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_all_types.xml" value="0.22" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_card_sample.xml" value="0.22" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_crop_cultivation.xml" value="0.25" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_crop_protection.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_eng_crop_cultivation.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_eng_plant_protection.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_englishinfo.xml" value="0.25" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_englishoptions.xml" value="0.18385416666666668" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_information_page.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_main.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/activity_planting_final.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/layout/header_menu.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/menu/main_menu.xml" value="0.20416666666666666" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" value="0.1" />
+        <entry key="..\:/AGRIINFO/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" value="0.1" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_11" default="true" project-jdk-name="11" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/build/classes" />
+  </component>
+  <component name="ProjectType">
+    <option name="id" value="Android" />
+  </component>
+</project>

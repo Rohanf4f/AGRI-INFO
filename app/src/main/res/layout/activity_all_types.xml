@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/infobackground"
+    tools:context=".AllTypes">
+
+    <Button
+        android:id="@+id/back_card"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:text="पाठीमागे"
+        app:layout_constraintBottom_toTopOf="@+id/btn_cultivation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.049"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.041" />
+
+    <Button
+        android:id="@+id/btn_cultivation"
+        android:layout_width="277dp"
+        android:layout_height="57dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.257"
+        android:background="@drawable/roundbtn"
+        android:text="पीक लागवड"
+        android:textSize="20dp" />
+
+        <Button
+            android:id="@+id/btn_Protection"
+            android:layout_width="280dp"
+            android:layout_height="59dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.4"
+            android:background="@drawable/roundbtn"
+            android:text="पीक संरक्षण"
+            android:textSize="20dp" />
+
+
+        <!--        <Button-->
+<!--            android:id="@+id/btn_cultivation"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="25dp"-->
+<!--            android:layout_marginTop="70dp"-->
+<!--            android:layout_marginRight="25dp"-->
+<!--            android:background="@drawable/roundbtn"-->
+<!--            android:paddingLeft="10dp"-->
+<!--            android:paddingRight="10dp"-->
+<!--            android:text="पीक लागवड"-->
+<!--            android:textSize="20dp" />-->
+
+<!--        <Button-->
+<!--            android:id="@+id/btn_Protection"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginLeft="25dp"-->
+<!--            android:layout_marginTop="15dp"-->
+<!--            android:layout_marginRight="25dp"-->
+<!--            android:background="@drawable/roundbtn"-->
+<!--            android:text="पीक संरक्षण"-->
+<!--            android:textSize="20dp" />-->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
